@@ -1,0 +1,33 @@
+{
+  "name": "Rasheed Alfalahi",
+  "short_name": "Rasheed Alfalahi",
+  "description": "معرض الأعمال الفنية والتصميمية للمصمم والمهندس البصري رشيد الفلاحي.",
+  "start_url": "./",
+  "id": "./",
+  "icons": [
+    {
+      "src": "./images/projects/icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./images/projects/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./images/projects/icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./images/projects/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
